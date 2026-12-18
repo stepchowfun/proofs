@@ -82,7 +82,7 @@
 
 -- Here are some identity functions for different universes:
 
-def id_prop (α : Prop) (x : α) := x
+theorem id_prop (α : Prop) (x : α) : α := x
 def id_type (α : Type) (x : α) := x
 
 -- Because `Prop` is impredicative, we can apply `id_prop` to itself.
